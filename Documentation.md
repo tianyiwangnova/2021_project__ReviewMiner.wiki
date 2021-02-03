@@ -16,5 +16,7 @@ the name of the column that stores the unique IDs of the comments
 
 the name of the column where the actual comments/reviews are stored
 
+* **Methods:**
 
+**one_time_analysis**_(aspect_mute_list: list = None, report_interval = None)_
 
