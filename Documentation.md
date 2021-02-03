@@ -5,4 +5,5 @@ Welcome to the 2021_project__ReviewMiner wiki!
 **Parameters:**
 
 **df: _pd.DataFrame, default=None_**
+
 a data frame where each row is a comment/review; The data frame should have at least an ID column that stores the unique IDs of the comments, and a review column where the actual comments/reviews are stored. You can initialize the class without `df` if you just want to use some of its methods to analyze external datasets. You can assign values to `df` later by `<class>.df = <your_data_frame>`
