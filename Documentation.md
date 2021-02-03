@@ -75,5 +75,10 @@ a dictionary with the aspects as keys and the opinions wrapped up as a single st
 
 It might take quite a while to extract the aspects and opinions if the dataset is very large. When extracting all the aspects and opinions, the function will report progress for every `report_interval` comments. When there're more than 500 comments and there's no specified report interval, the function will report progress every 10% of the comments. When there's no more 500 comments and no specified report interval, the function will only report when it finishes for all the comments.
 
+* Returns:
+
+**df_with_aspects_opinions** _pd.DataFrame_
+
+a pandas dataframe with id, reviews and the string version of the `aspect_opinion_dict` that has the aspects and opinions in each comment
 
 
