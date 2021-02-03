@@ -25,7 +25,7 @@ the name of the column where the actual comments/reviews are stored.
 
 ### **Methods:**
 
-* **one_time_analysis**_(report_interval: int = None)_
+#### **one_time_analysis**_(report_interval: int = None)_
 
 One time analysis to display popular aspects and opinions, distribution of sentiment scores of each comment, sentiment scores for common aspects, and aspects with the most negative comments.
 
