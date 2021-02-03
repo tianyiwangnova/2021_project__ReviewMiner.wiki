@@ -1,6 +1,6 @@
 Welcome to the 2021_project__ReviewMiner wiki!
 
-## | _class_ **ReviewMiner** 
+| _class_ **ReviewMiner** 
 
 ### **Parameters:**
 
