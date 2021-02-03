@@ -69,6 +69,8 @@ a dictionary with the aspects as keys and the opinions wrapped up as a single st
 
 ### aspect_opinon_for_all_comments(report_interval: int)
 
+Extract aspects and opinions for all the comments in a pandas dataframe. The function will drop the rows with `nan` comments.
+
 * Parameters: 
 
 **report_interval:** _int, default=None_
@@ -79,6 +81,8 @@ It might take quite a while to extract the aspects and opinions if the dataset i
 
 **df_with_aspects_opinions** _pd.DataFrame_
 
-a pandas dataframe with id, reviews and the string version of the `aspect_opinion_dict` that has the aspects and opinions in each comment
+A pandas dataframe with comment id, reviews and the string version of the `aspect_opinion_dict` that has the aspects and opinions of the comments.
+
+
 
 
