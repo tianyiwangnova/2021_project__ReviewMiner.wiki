@@ -1,9 +1,7 @@
-Welcome to the 2021_project__ReviewMiner wiki!
-
 ***
 
 
-`_class_ **ReviewMiner**_(df: pd.DataFrame = None, id_column: str = None, review_column: str = None)_`
+_class_ **ReviewMiner**_(df: pd.DataFrame = None, id_column: str = None, review_column: str = None)_
 
 ***
 
@@ -29,3 +27,4 @@ the name of the column where the actual comments/reviews are stored
 
 **one_time_analysis**_(aspect_mute_list: list = None, report_interval = None)_
 
+    * 
