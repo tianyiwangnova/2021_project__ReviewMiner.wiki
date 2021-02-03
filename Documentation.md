@@ -25,6 +25,13 @@ the name of the column where the actual comments/reviews are stored
 
 * **Methods:**
 
-**one_time_analysis**_(aspect_mute_list: list = None, report_interval = None)_
+**one_time_analysis**_(report_interval: int = None)_
 
-    * 
+One time analysis to display popular aspects and opinions, distribution of sentiment scores of each comment,
+        sentiment scores for common aspects, and aspects with the most negative comments
+
+* Parameters: 
+
+**report_interval: _int, default=None_**
+
+It might take quite a while to extract the aspects and opinions if the dataset is very large. When extracting all the aspects and opinions, the function will report progress for every `report_interval` comments. When there're more than 500 comments and there's no specified report interval, the function will report progress every 10% of the comments. When there's no more 500 comments and no specified report interval, the function will only report when it finishes for all the comments.
