@@ -1,12 +1,12 @@
 ***
-
+### **ReviewMiner**
 
 _class_ **ReviewMiner**_(df: pd.DataFrame = None, id_column: str = None, review_column: str = None)_
 
 ***
 
 
-### * **Parameters:**
+### **Parameters:**
 
 **df: _pd.DataFrame, default=None_**
 
@@ -23,9 +23,9 @@ the name of the column where the actual comments/reviews are stored.
 ***
 
 
-### * **Methods:**
+### **Methods:**
 
-**one_time_analysis**_(report_interval: int = None)_
+* **one_time_analysis**_(report_interval: int = None)_
 
 One time analysis to display popular aspects and opinions, distribution of sentiment scores of each comment, sentiment scores for common aspects, and aspects with the most negative comments.
 
@@ -35,7 +35,7 @@ One time analysis to display popular aspects and opinions, distribution of senti
 
 It might take quite a while to extract the aspects and opinions if the dataset is very large. When extracting all the aspects and opinions, the function will report progress for every `report_interval` comments. When there're more than 500 comments and there's no specified report interval, the function will report progress every 10% of the comments. When there's no more 500 comments and no specified report interval, the function will only report when it finishes for all the comments.
 
-**aspect_extractor**_(sentence: str)_
+* **aspect_extractor**_(sentence: str)_
 
 Extract aspects (noun phrases and nouns) from a sentence
 
@@ -51,7 +51,7 @@ The sentence for analyzing
 
 a list of aspects in the sentence
 
-**aspect_opinion_for_one_comment**_(comment: str)_
+* **aspect_opinion_for_one_comment**_(comment: str)_
 
 Extract aspects and opinions for one comment (which can consist of many sentences)
 
@@ -67,7 +67,7 @@ The sentence for analyzing
 
 a dictionary with the aspects as keys and the opinions wrapped up as a single string of words separated with ' ' e.g. `{'bedroom': 'sunny spacious', 'wardrobe': 'beautiful'}`
 
-**aspect_opinon_for_all_comments**_(report_interval: int)_
+* **aspect_opinon_for_all_comments**_(report_interval: int)_
 
 * Parameters: 
 
