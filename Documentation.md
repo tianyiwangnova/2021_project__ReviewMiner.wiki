@@ -6,7 +6,7 @@ _class_ **ReviewMiner**_(df: pd.DataFrame = None, id_column: str = None, review_
 ***
 
 
-* **Parameters:**
+### * **Parameters:**
 
 **df: _pd.DataFrame, default=None_**
 
@@ -23,7 +23,7 @@ the name of the column where the actual comments/reviews are stored.
 ***
 
 
-* **Methods:**
+### * **Methods:**
 
 **one_time_analysis**_(report_interval: int = None)_
 
