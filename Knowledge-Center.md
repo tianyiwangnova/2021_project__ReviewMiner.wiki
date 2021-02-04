@@ -30,6 +30,7 @@ We extract the noun phrases and nouns from the sentences.
 
 We extract aspects and opinions on sentence level and merge the aspects and opinions from all sentences. Within a sentence, for an aspect, we extract opinions in this way:
 
+![aspect_based_opinon](https://raw.githubusercontent.com/tianyiwangnova/2021_project__ReviewMiner/main/sample_data/extract_aspect_opinion.png)
 
 This is how we generate aspects and opinions for a sentence. The output is a dictionary. We do it for each sentence and merge the dictionaries. In the end we get a large dictionary with all the aspects and opinions. For each aspect, the “opinion” will be a collection of all the opinion words.
 
