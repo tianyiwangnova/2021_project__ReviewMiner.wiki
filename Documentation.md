@@ -24,7 +24,6 @@ the name of the column where the actual comments/reviews are stored.
 
 
 ## **Methods:**
-
 ### one_time_analysis (report_interval: int = None)
 
 One time analysis to display popular aspects and opinions, distribution of sentiment scores of each comment, sentiment scores for common aspects, and aspects with the most negative comments.
@@ -97,7 +96,7 @@ A pandas dataframe with 2 columns: `aspects`, `opinions`. The column `aspects` h
 
 ### most_popular_opinions(self, aspect: str, num_top_words: int = 10) 
 
-Collect the most popular opinion words for an aspect
+Collect the most popular opinion words for an aspect.
 
 * Parameters: 
 
@@ -107,13 +106,13 @@ The aspect for analyzing.
 
 **num_top_words:** _int, default=10_
 
-Numbers of most common opinions to collect
+Numbers of most common opinions to collect.
 
 * Returns:
 
 **aspect_plot:** _pd.DataFrame
 
-A pandas dataframe to show the most popular opinions words and the proportions of people using them to describe the aspect
+A pandas dataframe to show the most popular opinions words and the proportions of people using them to describe the aspect.
 
 <br>
 
@@ -123,21 +122,21 @@ plot popular opinions around an aspect; For example, we are interested in what p
         We pick the top n popular words people used to describe staff and calculalte among those who have expressed
         opinion towards "staff", how many percentage of them used certain words;
         The output will be a bar chart that shows the most popular opinion words associated with the aspect, and
-        their proportions
+        their proportions.
 
 * Parameters:
 
 **aspect:** _str_
 
-The aspect for analyzing
+The aspect for analyzing.
 
 **num_top_words:** _int, default = 10_
 
-Numbers of most common opinions to display
+Numbers of most common opinions to display.
 
 **change_figsize:** _bool, default = True_
 
-Change the figsize or not. If `True`, the figsize will be `num_top_words * 5`
+Change the figsize or not. If `True`, the figsize will be `num_top_words * 5`.
 
 **xticks_rotation:** _int, default = 45_
 
@@ -147,20 +146,20 @@ The rotation degree for xticks in the chart.
 
 ### popular_aspects_view()
 
-Quick plot: single_aspect_view for the top 9 aspects
+Quick plot: single_aspect_view for the top 9 aspects.
 
 <br>
 
 ### sentiment_for_one_comment(comment: str) 
 
 Calculalte sentiment score for one comment ==> the mean of (polarity * subjectivity) for each sentence
-        (if the sentence has a non-zero polarity)
+        (if the sentence has a non-zero polarity).
 
 * Parameters:
 
 **comment:** _str_
 
-The comment (which can consist of multiple sentences)
+The comment (which can consist of multiple sentences).
 
 * Return
 
@@ -179,13 +178,13 @@ Plot the histogram of the sentiment scores for all the comments.
 ### sentiment_for_one_aspect(aspect: str)
 
 Return the average sentiment score for an aspect;
-        Average sentiment score: the average of the sentiment scores of the opinion words
+        Average sentiment score: the average of the sentiment scores of the opinion words.
 
 * Parameters:
 
 **aspect:** _str_
 
-the aspect for analyzing
+the aspect for analyzing.
 
 * Returns: 
 
@@ -194,6 +193,61 @@ the aspect for analyzing
 the average of the sentiment scores of the opinion words.
 
 <br>
+
+### aspects_radar_plot(aspects: list)
+
+Plot the sentiment score radar chart for designated aspects.
+
+* Parameters:
+
+**aspects:** _list_
+
+A list of aspects to visualize.
+
+<br>
+
+### return_all_negative_sentences()
+
+Return all negative sentences in the reviews data.
+
+* Returns:
+
+**negatives:** _list_
+All negative sentences in a list.
+
+<br>
+
+### negative_comments_by_aspects()
+
+Returns:
+
+**result:** _dict_
+
+A dictionary where keys are the aspects and values are the sentences associated with the aspects.
+
+<br>
+
+### negative_comments_view()
+
+Barplot on the numbers of negative sentences of each aspect
+
+<br>
+
+### return_negative_comments_of_aspect(aspect: str)
+
+Return all the negative comments related to an aspect in a list
+
+* Parameters:
+
+**aspect:** _str_
+
+The aspect for analyzing.
+
+* Returns:
+
+A list of all the related negative comments; Will return an empty list if there's no negative comments
+
+
 
 
 
