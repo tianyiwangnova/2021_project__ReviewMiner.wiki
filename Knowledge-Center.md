@@ -16,4 +16,20 @@ Here we assume that each customer only comments once. “Comment by a single cus
 
 “Sentences in a comment” is important when we do analysis on aspects. We will talk about aspects later. But imagine we would like to know a specific aspect of a product. Usually the customers will mention an aspect for only one time in their reviews. We just break down the comments to sentences to make it easier.
 
-## 
+## aspects and opinions
+
+**Aspect** is the attributes of the product that will affect the customers’ attitudes towards the product. For a hotel, aspects can be “bed”, “breakfast”, “location”, “staff”... For a restaurant, aspect can be “vibe”, “food”, “staff”, “music”... 
+
+**Opinions** are the words customers used to describe the aspects. They are associated with aspects.
+
+* How we extract aspects?
+
+We extract the noun phrases and nouns from the sentences.
+
+* How we extract opinions?
+
+We extract aspects and opinions on sentence level and merge the aspects and opinions from all sentences. Within a sentence, for an aspect, we extract opinions in this way:
+
+
+There are definitely other ways to extract aspects and opinions like topic modeling and supervised learning approach. We want to offer a more secure and controllable approach so that the users can get meaningful insights without taking the effort to learn and tune the algorithm. There are definitely some edge cases that are yet to be caught and in the future we will add more rules to make sure it works well for more and more scenarios. 
+
