@@ -219,7 +219,7 @@ All negative sentences in a list.
 
 ### negative_comments_by_aspects()
 
-Returns:
+* Returns:
 
 **result:** _dict_
 
