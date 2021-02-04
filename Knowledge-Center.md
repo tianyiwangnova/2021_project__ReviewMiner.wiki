@@ -35,5 +35,22 @@ This is how we generate aspects and opinions for a sentence. The output is a dic
 
 There are definitely other ways to extract aspects and opinions like topic modeling and supervised learning approach. We want to offer a more secure and controllable approach so that the users can get meaningful insights without taking the effort to learn and tune the algorithm. There are definitely some edge cases that are yet to be caught and in the future we will add more rules to make sure it works well for more and more scenarios. 
 
+## Sentiment Score
+
+Sentiment score shows how positively or negatively a customer reviews the product/service, usually ranging from -1 to 1. We are interested in two kinds of sentiment: sentiment for comment and sentiment for aspects.
+
+* Sentiment for a sentence
+
+Using functions in `TextBlob`, this is `polarity * subjectivity`.
+
+* Sentiment for a comment
+
+This is the average sentiment score for the sentences that have none zero sentiment scores.
+
+* Sentiment for an aspect
+
+First calculate the sentiment for each of the opinion words. Then calculate the average sentiment score for the words that have none zero sentiment scores.
+
+
 
 
