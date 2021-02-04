@@ -35,6 +35,8 @@ One time analysis to display popular aspects and opinions, distribution of senti
 
 It might take quite a while to extract the aspects and opinions if the dataset is very large. When extracting all the aspects and opinions, the function will report progress for every `report_interval` comments. When there're more than 500 comments and there's no specified report interval, the function will report progress every 10% of the comments. When there's no more 500 comments and no specified report interval, the function will only report when it finishes for all the comments.
 
+<br>
+
 ### aspect_extractor(sentence: str)
 
 Extract aspects (noun phrases and nouns) from a sentence
@@ -51,6 +53,8 @@ The sentence for analyzing
 
 a list of aspects in the sentence
 
+<br>
+
 ### aspect_opinion_for_one_comment(comment: str)
 
 Extract aspects and opinions for one comment (which can consist of many sentences)
@@ -66,6 +70,8 @@ The sentence for analyzing
 **aspect_opinion_dict:** _dict_
 
 a dictionary with the aspects as keys and the opinions wrapped up as a single string of words separated with ' ' e.g. `{'bedroom': 'sunny spacious', 'wardrobe': 'beautiful'}`
+
+<br>
 
 ### aspect_opinon_for_all_comments(report_interval: int)
 
@@ -87,6 +93,8 @@ A pandas dataframe with comment id, reviews and the string version of the `aspec
 
 A pandas dataframe with 2 columns: `aspects`, `opinions`. The column `aspects` has the all the aspects in the review data. The column `opinions` has the opinion words collected for each of the aspects. The dataframe is sorted by the numbers of opinion words (can have replicates since we are collecting all the opinion words) in descending order.
 
+<br>
+
 ### most_popular_opinions(self, aspect: str, num_top_words: int = 10) 
 
 Collect the most popular opinion words for an aspect
@@ -106,6 +114,8 @@ Numbers of most common opinions to collect
 **aspect_plot:** _pd.DataFrame
 
 A pandas dataframe to show the most popular opinions words and the proportions of people using them to describe the aspect
+
+<br>
 
 ### single_aspect_view(aspect: str, num_top_words: int = 10, change_figsize: bool = True, xticks_rotation: int = 45)
 
@@ -133,9 +143,13 @@ Change the figsize or not. If `True`, the figsize will be `num_top_words * 5`
 
 The rotation degree for xticks in the chart.
 
+<br>
+
 ### popular_aspects_view()
 
 Quick plot: single_aspect_view for the top 9 aspects
+
+<br>
 
 ### sentiment_for_one_comment(comment: str) 
 
@@ -154,9 +168,13 @@ The comment (which can consist of multiple sentences)
 
 The sentiment score of the sentence.
 
+<br>
+
 ### overall_sentiment()
 
 Plot the histogram of the sentiment scores for all the comments.
+
+<br>
 
 ### sentiment_for_one_aspect(aspect: str)
 
@@ -173,7 +191,12 @@ the aspect for analyzing
 
 **aspect_sent_score:** _float_
 
-the average of the sentiment scores of the opinion words
+the average of the sentiment scores of the opinion words.
+
+<br>
+
+
+
 
 
 
