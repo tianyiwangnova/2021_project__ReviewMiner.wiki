@@ -4,11 +4,7 @@ This is a page to explain the key concepts in the package and how aspects and op
 
 ## Comments and Sentences
 
-A review dataset is mostly like this: 
-
-
-
-We can see the level of granularity:
+The level of granularity in review data:
 
 `Review data → comment by a single customer → sentences in a comment`
 
